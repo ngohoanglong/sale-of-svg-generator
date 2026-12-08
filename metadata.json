@@ -1,0 +1,6 @@
+{
+  "name": "Badge SVG Foundry",
+  "description": "Visual circular promotional badge builder that outputs clean, scalable SVG markup with automatic circle-chord text fitting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,158 @@
+import type { BadgePreset } from '../types/badge';
+import { DEFAULT_BADGE_CONFIG } from '../utils/badgeMath';
+
+export const BADGE_PRESETS: BadgePreset[] = [
+  {
+    id: 'original-50-off',
+    name: 'Up to 50% Off',
+    summary: 'Original 200x200 currentColor SVG ring',
+    config: DEFAULT_BADGE_CONFIG,
+  },
+  {
+    id: 'flash-sale-40',
+    name: 'Flash Sale 40%',
+    summary: 'Crimson stroke with soft tinted fill',
+    config: {
+      ...DEFAULT_BADGE_CONFIG,
+      className: 'flash-sale-badge',
+      useCurrentColor: false,
+      strokeWidth: 4,
+      color: '#B91C1C',
+      backgroundColor: '#FEF2F2',
+      lines: [
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[0],
+          id: 'flash-top',
+          text: 'Flash Sale',
+          fontSize: 30,
+          letterSpacing: 0.5,
+          maxWidth: 132,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[1],
+          id: 'flash-hero',
+          text: '40%',
+          fontSize: 80,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[2],
+          id: 'flash-bottom',
+          text: '24H Only',
+          fontSize: 30,
+          letterSpacing: 1,
+          maxWidth: 100,
+        },
+      ],
+    },
+  },
+  {
+    id: 'editorial-new',
+    name: 'New Season 2026',
+    summary: 'Editorial serif with bold SVG ring',
+    config: {
+      ...DEFAULT_BADGE_CONFIG,
+      className: 'editorial-seal',
+      useCurrentColor: false,
+      strokeWidth: 5,
+      ringInset: 5,
+      borderStyle: 'solid',
+      color: '#18181B',
+      backgroundColor: '#FFFFFF',
+      lines: [
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[0],
+          id: 'ed-top',
+          text: 'Edition',
+          fontSize: 28,
+          letterSpacing: 3,
+          fontFamily: "'DM Sans', sans-serif",
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[1],
+          id: 'ed-hero',
+          text: '2026',
+          fontSize: 64,
+          fontFamily: "'Playfair Display', serif",
+          y: 122,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[2],
+          id: 'ed-bottom',
+          text: 'Release',
+          fontSize: 28,
+          letterSpacing: 3,
+          fontFamily: "'DM Sans', sans-serif",
+        },
+      ],
+    },
+  },
+  {
+    id: 'bogo-dashed',
+    name: 'Buy 1 Get 1',
+    summary: 'Dashed stroke-dasharray SVG badge',
+    config: {
+      ...DEFAULT_BADGE_CONFIG,
+      className: 'coupon-badge',
+      useCurrentColor: false,
+      strokeWidth: 3.5,
+      borderStyle: 'dashed',
+      color: '#15803D',
+      backgroundColor: '#F0FDF4',
+      lines: [
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[0],
+          id: 'bogo-top',
+          text: 'Buy 1',
+          fontSize: 40,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[1],
+          id: 'bogo-hero',
+          text: 'GET 1',
+          fontSize: 68,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[2],
+          id: 'bogo-bottom',
+          text: 'Free',
+          fontSize: 46,
+        },
+      ],
+    },
+  },
+  {
+    id: 'save-25',
+    name: 'Save $25 Now',
+    summary: 'Inverted dark fill SVG stamp',
+    config: {
+      ...DEFAULT_BADGE_CONFIG,
+      className: 'discount-stamp',
+      useCurrentColor: false,
+      strokeWidth: 4,
+      color: '#F8FAFC',
+      backgroundColor: '#0F172A',
+      lines: [
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[0],
+          id: 'save-top',
+          text: 'Save',
+          fontSize: 40,
+          letterSpacing: 2,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[1],
+          id: 'save-hero',
+          text: '$25',
+          fontSize: 78,
+        },
+        {
+          ...DEFAULT_BADGE_CONFIG.lines[2],
+          id: 'save-bottom',
+          text: 'Today',
+          fontSize: 38,
+          letterSpacing: 2,
+        },
+      ],
+    },
+  },
+];
